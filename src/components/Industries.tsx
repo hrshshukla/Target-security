@@ -1,9 +1,9 @@
 import { motion } from 'framer-motion';
-import industrialImg from '@/assets/industries/industrial.png';
-import commercialImg from '@/assets/industries/commercial.png';
-import hotelImg from '@/assets/industries/hotel-hospital.png';
-import residentialImg from '@/assets/industries/residential.png';
-import eventsImg from '@/assets/industries/events.png';
+import industrialImg from '@/assets/industries/industrial.jpeg';
+import commercialImg from '@/assets/industries/commercial.jpeg';
+import hotelImg from '@/assets/industries/hotel-hospital.jpeg';
+import residentialImg from '@/assets/industries/residential.jpeg';
+import eventsImg from '@/assets/industries/events.jpeg';
 import { CallCTAButton } from './CallCTAButton';
 import { scrollToForm } from '@/lib/scroll';
 

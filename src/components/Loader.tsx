@@ -122,7 +122,7 @@ export default function Loader({ onComplete, returning = false }: LoaderProps) {
             textTransform: 'uppercase',
             textShadow: '0 0 24px rgba(14,165,233,0.6)',
           }}>
-            Target Security
+            Industrial Security
           </div>
           <div style={{
             fontFamily: "'Inter', system-ui, sans-serif",

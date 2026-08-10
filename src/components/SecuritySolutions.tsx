@@ -1,8 +1,8 @@
 import { motion } from 'framer-motion';
 import { ShieldAlert, ShieldCheck, UserCheck } from 'lucide-react';
-import armedImg from '@/assets/security-solutions/armed-officer.png';
-import unarmedImg from '@/assets/security-solutions/unarmed-officer.png';
-import bouncersImg from '@/assets/security-solutions/bouncer.png';
+import armedImg from '@/assets/security-solutions/armed-officer.jpeg';
+import unarmedImg from '@/assets/security-solutions/unarmed-officer.jpeg';
+import bouncersImg from '@/assets/security-solutions/bouncer.jpeg';
 
 const services = [
   {

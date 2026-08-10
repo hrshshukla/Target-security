@@ -4,9 +4,9 @@ import { Star, Shield as ShieldIcon, Clock, Zap } from 'lucide-react';
 import { CallCTAButton } from './CallCTAButton';
 import { motion, Variants } from 'framer-motion';
 
-import hero1 from '../assets/hero/hero-1.png';
-import hero2 from '../assets/hero/hero-2.png';
-import hero3 from '../assets/hero/hero-3.png';
+import hero1 from '../assets/hero/hero-1.jpg';
+import hero2 from '../assets/hero/hero-2.jpg';
+import hero3 from '../assets/hero/hero-3.jpeg';
 
 const slides = [
   { image: hero1, alt: 'Armed security officers in formation' },

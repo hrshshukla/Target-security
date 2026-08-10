@@ -110,7 +110,7 @@ export default async function handler(req, res) {
                 New Customer
               </h1>
               <p style="margin:0;font-size:12px;color:#94a3b8;letter-spacing:0.4px;">
-                TARGET SECURITY · NAGPUR
+                Industrial Security · NAGPUR
               </p>
 
               <!-- Pill badge -->
@@ -210,8 +210,8 @@ export default async function handler(req, res) {
           <tr>
             <td style="padding:14px 14px 20px;border-top:1px solid rgba(56,189,248,0.12);text-align:center;">
               <p style="margin:0;font-size:12px;color:#475569;line-height:1.6;">
-                Sent automatically from the Target Security contact form.<br/>
-                © ${new Date().getFullYear()} Target Security · Nagpur
+                Sent automatically from the Industrial Security contact form.<br/>
+                © ${new Date().getFullYear()} Industrial Security · Nagpur
               </p>
             </td>
           </tr>
@@ -229,7 +229,7 @@ export default async function handler(req, res) {
   try {
     const transporter = createTransporter();
     await transporter.sendMail({
-      from: `"Target Security Website" <${process.env.GMAIL_USER}>`,
+      from: `"Industrial Security Website" <${process.env.GMAIL_USER}>`,
       to: "helloharshshukla@gmail.com",
       subject: `🛡️ New Customer — ${safeName}`,
       html,

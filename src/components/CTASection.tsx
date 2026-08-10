@@ -2,7 +2,7 @@ import { useState, useRef, useEffect } from 'react';
 import { Phone, User, Hash, Shield, ChevronDown, CheckCircle2, Loader2, AlertTriangle, X } from 'lucide-react';
 import { CallCTAButton } from './CallCTAButton';
 import { motion, AnimatePresence, type Variants } from 'framer-motion';
-import ctaBg from '../assets/cta/background.png';
+import ctaBg from '../assets/cta/background.jpeg';
 
 const LOCATION_OPTIONS = [
   'Office Security',
@@ -285,7 +285,7 @@ export function CTASection() {
     <section className="relative py-32 z-10">
       {/* Background image */}
       <div className="absolute inset-0 z-0">
-        <img src={ctaBg} alt="Target Security Team"
+        <img src={ctaBg} alt="Industrial Security Team"
           className="w-full h-full object-cover object-center" />
       </div>
       {/* Dark overlay */}
@@ -303,7 +303,7 @@ export function CTASection() {
             className="text-center lg:text-left"
           >
             <h2 className="text-4xl md:text-6xl font-display font-black text-white mb-6">
-              Target Security<br />
+              Industrial Security<br />
               <span className="gold-text">In Action</span>
             </h2>
             <p className="text-lg md:text-xl text-gray-300 max-w-lg mx-auto lg:mx-0">

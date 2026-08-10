@@ -12,7 +12,7 @@ export function Footer() {
               <Shield className="w-8 h-8 text-primary" strokeWidth={2.5} />
               <div className="flex flex-col">
                 <span className="font-display font-black text-xl tracking-wider leading-none text-foreground">
-                  TARGET SECURITY
+                  Industrial Security
                 </span>
                 <span className="gold-text text-[10px] uppercase tracking-[0.2em] font-bold mt-1">
                   Security Services
@@ -67,7 +67,7 @@ export function Footer() {
 
         <div className="pt-8 border-t border-border flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-muted-foreground text-sm">
-            &copy; {new Date().getFullYear()} Target Security. All rights reserved.
+            &copy; {new Date().getFullYear()} Industrial Security. All rights reserved.
           </p>
           <div className="text-muted-foreground text-sm font-semibold flex items-center gap-2">
             <Shield className="w-4 h-4 text-primary" /> Licensed & Insured in Nagpur

@@ -2,8 +2,8 @@ import { useRef, useEffect, useCallback } from 'react';
 import { motion } from 'framer-motion';
 import { CheckCircle2 } from 'lucide-react';
 import useEmblaCarousel from 'embla-carousel-react';
-import img1 from '@/assets/office/office-exterior-1.png';
-import img2 from '@/assets/office/office-exterior-2.png';
+import img1 from '@/assets/office/office-exterior-1.jpeg';
+import img2 from '@/assets/office/office-exterior-2.jpeg';
 import { CallCTAButton } from './CallCTAButton';
 
 const features = [
@@ -46,7 +46,7 @@ export function WhyChooseUs() {
           >
             <h2 className="text-4xl md:text-5xl font-display font-black text-foreground mb-8">
               Why Choose <br/>
-              <span className="gold-text">Target Security</span>
+              <span className="gold-text">Industrial Security</span>
             </h2>
             <p className="text-muted-foreground text-lg mb-10 leading-relaxed max-w-lg">
               We do more than provide guards. We build security plans made for your needs, with fast response when it matters.

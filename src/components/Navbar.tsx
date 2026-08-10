@@ -82,8 +82,8 @@ export function Navbar() {
               <a href="#home" className="flex items-center gap-3" data-testid="link-home">
                 <Shield className="w-8 h-8 text-primary" strokeWidth={2.5} />
                 <div className="flex flex-col">
-                  <span className="font-display font-black text-xl tracking-wider leading-none text-foreground">
-                    TARGET SECURITY
+                  <span className="font-display uppercase font-black text-xl tracking-wider leading-none text-foreground">
+                    Industrial Security
                   </span>
                   <span className="gold-text text-[10px] uppercase tracking-[0.2em] font-bold mt-1">
                     Security Services
